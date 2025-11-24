@@ -1,0 +1,170 @@
+[
+    {
+        "nome": "Red Dead Redemption 2",
+        "descricao": "Jogo de ação e aventura em mundo aberto que se passa no Velho Oeste, seguindo a história do fora da lei Arthur Morgan.",
+        "ano": "2018",
+        "link": "https://www.rockstargames.com/reddeadredemption2/br"
+    },
+    {
+        "nome": "Postal 2",
+        "descricao": "Jogo de tiro em primeira pessoa conhecido por seu humor negro e violência controversa, onde o jogador vive uma semana na pele do 'Postal Dude'.",
+        "ano": "2003",
+        "link": "https://store.steampowered.com/app/223470/POSTAL_2/"
+    },
+    {
+        "nome": "Manhunt",
+        "descricao": "Jogo de ação e furtividade com temática de terror psicológico, onde o jogador é forçado a participar de filmes snuff.",
+        "ano": "2003",
+        "link": "https://www.rockstargames.com/br/games/manhunt"
+    },
+    {
+        "nome": "Call of Duty: Modern Warfare II",
+        "descricao": "Jogo de tiro em primeira pessoa que faz parte da popular franquia Call of Duty, com foco em combate militar moderno.",
+        "ano": "2022",
+        "link": "https://www.callofduty.com/br/pt/modernwarfare2"
+    },
+    {
+        "nome": "The Witcher 3: Wild Hunt",
+        "descricao": "RPG de ação em mundo aberto que segue a jornada do caçador de monstros Geralt de Rívia em busca de sua filha adotiva.",
+        "ano": "2015",
+        "link": "https://www.thewitcher.com/br/pt/witcher3"
+    },
+    {
+        "nome": "Grand Theft Auto V",
+        "descricao": "Jogo de ação e aventura em mundo aberto que intercala as histórias de três protagonistas em meio ao crime na cidade de Los Santos.",
+        "ano": "2013",
+        "link": "https://www.rockstargames.com/gta-v"
+    },
+    {
+        "nome": "Minecraft",
+        "descricao": "Jogo sandbox que permite aos jogadores construir com uma variedade de blocos em um mundo 3D gerado proceduralmente.",
+        "ano": "2011",
+        "link": "https://www.minecraft.net/pt-pt"
+    },
+    {
+        "nome": "The Elder Scrolls V: Skyrim",
+        "descricao": "RPG de ação em mundo aberto onde o jogador assume o papel do Dragonborn, um herói destinado a derrotar o dragão Alduin.",
+        "ano": "2011",
+        "link": "https://elderscrolls.bethesda.net/pt/skyrim"
+    },
+    {
+        "nome": "Elden Ring",
+        "descricao": "RPG de ação desenvolvido pela FromSoftware em colaboração com George R. R. Martin, conhecido por sua dificuldade e vasto mundo aberto.",
+        "ano": "2022",
+        "link": "https://pt.bandainamcoent.eu/elden-ring/elden-ring"
+    },
+    {
+        "nome": "Stardew Valley",
+        "descricao": "Simulador de fazenda e RPG onde o jogador herda uma fazenda e começa uma nova vida no campo, interagindo com a comunidade local.",
+        "ano": "2016",
+        "link": "https://www.stardewvalley.net/"
+    },
+    {
+        "nome": "Hades",
+        "descricao": "Jogo de ação do gênero roguelike, onde o jogador controla Zagreus, o filho de Hades, em sua tentativa de escapar do submundo.",
+        "ano": "2020",
+        "link": "https://www.supergiantgames.com/games/hades/"
+    },
+    {
+        "nome": "Cyberpunk 2077",
+        "descricao": "RPG de ação em primeira pessoa ambientado na metrópole futurista de Night City, onde o jogador controla o mercenário V.",
+        "ano": "2020",
+        "link": "https://www.cyberpunk.net/br/pt-br/"
+    },
+    {
+        "nome": "Dark Souls",
+        "descricao": "RPG de ação que se passa no reino fictício de Lordran, onde os jogadores assumem o papel de um personagem morto-vivo amaldiçoado que inicia uma peregrinação para descobrir o destino de sua espécie.",
+        "ano": "2011",
+        "link": "https://en.bandainamcoent.eu/dark-souls/dark-souls"
+    },
+    {
+        "nome": "Bully",
+        "descricao": "Jogo de ação e aventura que acompanha o estudante delinquente Jimmy Hopkins, que é matriculado involuntariamente no internato Bullworth Academy.",
+        "ano": "2006",
+        "link": "https://www.rockstargames.com/br/games/bully"
+    },
+    {
+        "nome": "Doom",
+        "descricao": "Jogo de tiro em primeira pessoa que combina gráficos 3D com violência gráfica, colocando o jogador na pele de um fuzileiro espacial lutando contra demônios.",
+        "ano": "1993",
+        "link": "https://bethesda.net/pt/game/doom"
+    },
+    {
+        "nome": "Tekken 8",
+        "descricao": "Novo capítulo da saga de luta que continua a trágica história da linhagem Mishima. Desenvolvido com Unreal Engine 5, apresenta 32 lutadores com visuais de última geração.",
+        "ano": "2024",
+        "link": "https://en.bandainamcoent.eu/tekken/tekken-8"
+    },
+    {
+        "nome": "The Last of Us Part I",
+        "descricao": "Jogo de ação, aventura e survival horror que segue a jornada de Joel e Ellie em um mundo pós-apocalíptico, refeito para uma nova geração de jogadores.",
+        "ano": "2022",
+        "link": "https://www.playstation.com/pt-br/games/the-last-of-us-part-i/"
+    },
+    {
+        "nome": "God of War",
+        "descricao": "Jogo de ação e aventura que serve como uma nova abordagem para a série, focando na mitologia nórdica e na relação entre Kratos e seu filho Atreus. [3, 8]",
+        "ano": "2018",
+        "link": "https://www.playstation.com/pt-br/games/god-of-war/"
+    },
+    {
+        "nome": "Hollow Knight",
+        "descricao": "Jogo de ação e aventura 2D do gênero metroidvania, ambientado no reino de Hallownest, onde o jogador controla um cavaleiro insetoide. [2, 7]",
+        "ano": "2017",
+        "link": "https://www.teamcherry.com.au/hollowknight"
+    },
+    {
+        "nome": "BioShock",
+        "descricao": "Jogo de tiro em primeira pessoa que se passa na cidade subaquática distópica de Rapture, combinando elementos de RPG e survival horror. [5]",
+        "ano": "2007",
+        "link": "https://store.steampowered.com/app/7670/BioShock/"
+    },
+    {
+        "nome": "The Legend of Zelda: Breath of the Wild",
+        "descricao": "Jogo de ação e aventura que reinventa a série com um vasto mundo aberto, física realista e liberdade de exploração.",
+        "ano": "2017",
+        "link": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-breath-of-the-wild-switch/"
+    },
+    {
+        "nome": "Portal 2",
+        "descricao": "Jogo de quebra-cabeça em primeira pessoa que expande a jogabilidade baseada em portais com novos desafios e uma narrativa envolvente.",
+        "ano": "2011",
+        "link": "https://store.steampowered.com/app/620/Portal_2/"
+    },
+    {
+        "nome": "Mass Effect 2",
+        "descricao": "RPG de ação e ficção científica onde o jogador assume o papel do Comandante Shepard para montar uma equipe de elite e salvar a galáxia.",
+        "ano": "2010",
+        "link": "https://www.ea.com/pt-br/games/mass-effect/mass-effect-legendary-edition"
+    },
+    {
+        "nome": "Bloodborne",
+        "descricao": "RPG de ação da FromSoftware com combate rápido e uma atmosfera de terror gótico na cidade amaldiçoada de Yharnam.",
+        "ano": "2015",
+        "link": "https://www.playstation.com/pt-br/games/bloodborne/"
+    },
+    {
+        "nome": "Celeste",
+        "descricao": "Jogo de plataforma indie aclamado por sua jogabilidade precisa, design de níveis desafiador e uma história tocante sobre saúde mental.",
+        "ano": "2018",
+        "link": "https://www.celestegame.com/"
+    },
+    {
+        "nome": "Disco Elysium",
+        "descricao": "RPG de mundo aberto sem combate, focado em diálogos e investigação, onde o jogador é um detetive com amnésia resolvendo um assassinato.",
+        "ano": "2019",
+        "link": "https://zaumstudio.com/"
+    },
+    {
+        "nome": "Resident Evil 4",
+        "descricao": "Jogo de survival horror que redefiniu a série com uma perspectiva sobre o ombro e mais foco na ação, enquanto Leon S. Kennedy resgata a filha do presidente.",
+        "ano": "2005",
+        "link": "https://www.residentevil.com/re4/"
+    },
+    {
+        "nome": "Metal Gear Solid V: The Phantom Pain",
+        "descricao": "Jogo de ação e furtividade em mundo aberto que oferece liberdade tática sem precedentes para o jogador completar missões como Punished 'Venom' Snake.",
+        "ano": "2015",
+        "link": "https://www.konami.com/mg/mgs5/"
+    }
+]
